@@ -1,0 +1,1299 @@
+#EXTM3U x-tvg-url="http://epg.stream4k.biz:9080/public/epg.xml.gz" url-tvg="http://epg.stream4k.biz:9080/public/epg.xml.gz"
+#EXTINF:-1 tvg-id="BerTV_Urbano Latino",BerTV_Urbano Latino
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3940dc0d9c05ee137be1d6355b452006/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Alternative",BerTV_Alternative
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/52873afd29fff0b2761ab542a78f2f93/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Alternative_Europe",BerTV_Alternative_Europe
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2d1aa8b9d1d437947544f240bf0bdc78/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Alternative_International",BerTV_Alternative_International
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f672704235c1b8a8b4d3eb91a3c42351/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Alternative_North America",BerTV_Alternative_North America
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/36c4a2683ceb8775de975f970f3a573f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Bass Music",BerTV_Bass Music
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2dd5faaa296df3b3d7a4deb748ad4ae3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Chanson",BerTV_Chanson
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/83e881fee4a6a9d8be26ba3be375d261/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Country",BerTV_Country
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5b55315001220101e581d7ea399ca751/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Dance",BerTV_Dance
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b597ed4e1012860f7bcb927344d944e2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Deep House",BerTV_Deep House
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b64b247c4065c32af018496abab5c1fe/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Dembow",BerTV_Dembow
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/09092ced61e675a20ba4e2a2b01d74e1/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Disco",BerTV_Disco
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7abf6750f6df8f2419daf571e6c99c72/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Electronic",BerTV_Electronic
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/757da2f93da2b89277f66b4796d69c18/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Eurodance",BerTV_Eurodance
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/df77929aa9bee1550065e03ff5cc30d3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Hard Rock",BerTV_Hard Rock
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/abb38d0941721c852ce46a0653dd73df/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Hip Hop and Rap",BerTV_Hip Hop and Rap
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5398a4f1308b09414bbc3eab1289789c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Industrial Metal",BerTV_Industrial Metal
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a2d5cf90eee747a06a45d9e3ed9eaed9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_K-pop",BerTV_K-pop
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/37cc92bd06754187dcef97d7b89f6ac2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Latin",BerTV_Latin
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9a9fcd3587ef0ef1b74a5c0f9d6dc559/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Metal",BerTV_Metal
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/73615d6b6a378bfef9c363bd155e179e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Pop",BerTV_Pop
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0141dedee0befeea6b4b7f5d60ad3760/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Punk",BerTV_Punk
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/dff1be8922ff0f1601a17cd753cff68c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Rap and Hip Hop",BerTV_Rap and Hip Hop
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9fc60cad1af72454c28b96a91f598c0c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Reggaeton",BerTV_Reggaeton
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/77dc91a2249bd0ad94726057db89998e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_RnB and Soul",BerTV_RnB and Soul
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4958de2d7df4cdb130c1b1aa3a6cd7c8/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Rock",BerTV_Rock
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f605583152d941a9040f5f4ac26aea2a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Techno",BerTV_Techno
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ff17c426092c070e6f834bdce0741c44/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Trap",BerTV_Trap
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f70d43fbfb63be956934e56a96aecf90/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BerTV_Tropical House",BerTV_Tropical House
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2276e09b4689eaf1cbd91454b881f467/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_amateur_HD",BearTV_amateur_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a7d355ef9d5859914c153b82d9ddaf43/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_anal_HD",BearTV_anal_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9220f6095a60a1a6d058ad157e3d56e0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_asian_HD",BearTV_asian_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9235ac3018f58b59f73b2379830908d3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_babe_HD",BearTV_babe_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ef2f64f5dbc24628001549bffed7261e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_bdsm_HD",BearTV_bdsm_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c745662580097f9695c35d59e8e5c978/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_beautiful_HD",BearTV_beautiful_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/488b10ce1a16963c205ac3b5b90477a8/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_beautiful_tits_HD",BearTV_beautiful_tits_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8e2337bd104a5ea094b9d35ff04b62a7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_big_ass_HD",BearTV_big_ass_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4b91c5ab879013cabe8da544ec1e45d9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_big_dick_HD",BearTV_big_dick_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e405a67dde5a1c4463a9985229f07127/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_big_nipples_HD",BearTV_big_nipples_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/014e7ff04e21b43bc038a4ef9a771f9f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_big_tits_HD",BearTV_big_tits_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e6711cc3dc7e14a6cfccc742f9896112/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_black-haired_HD",BearTV_black-haired_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/60a529ef0b185d93d7fa11d587e4098d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_blonde_HD",BearTV_blonde_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9753a2396d759fc0a5ad77a613904bd2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_blowjob_HD",BearTV_blowjob_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b300e00283ced0c30355e8ba2511d819/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_brunette_HD",BearTV_brunette_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7322b9535059ccc2d61e52937878f4fd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_close_up_HD",BearTV_close_up_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0c54ab55ac40acaa455e6e74dca48e71/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_clothes_HD",BearTV_clothes_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ddf8783d72eec2290e2e7d12f1dccba4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_creampie_HD",BearTV_creampie_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ad8cb5fefa7b6a35833a93d8610521d2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_cum_in_mouth_HD",BearTV_cum_in_mouth_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/778eebc8519075ba05bb175818320060/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_cum_on_tits_HD",BearTV_cum_on_tits_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2cda9d464dfe764814ae7de315b779c0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_cumshot_HD",BearTV_cumshot_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2dada83a4330d762942871c17eef3c30/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_cute_HD",BearTV_cute_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e29ccbe154b9528db07b7c62ad008963/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_deepthroat_HD",BearTV_deepthroat_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9a6dc921ce4a64b538b40b27e26f407c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_doggystyle_HD",BearTV_doggystyle_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3cb206b83c819f91a39f6092ed4b6134/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_double_penetration_HD",BearTV_double_penetration_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f048214c20e74d1a8afa53411b5604d5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_ebony_HD",BearTV_ebony_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/91c0bc379931c1887617e339d155110d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_european_HD",BearTV_european_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a54e89d7bfa458b906aefc32f3bf0306/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_facial_HD",BearTV_facial_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/812c27c835b04683b6cbe66b9b4ed9fc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_fetish_HD",BearTV_fetish_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f208c1251dd5c78bad674a82bed5de94/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_ffm_HD",BearTV_ffm_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0f8218af6e83c2d7f16b9928eb47e648/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_fingering_HD",BearTV_fingering_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a8be66e015be79788db0b080d5fcc581/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_fisting_HD",BearTV_fisting_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8639d43fc1855aed217e575e27597a6b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_gagging_HD",BearTV_gagging_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5033d4552b4c8d0c148459cad06c63df/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_group_HD",BearTV_group_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d9053616fd28cf03d92b433768734ad2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_hairy_HD",BearTV_hairy_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6d7552190d09b9e7b57cc0896aa187c0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_hardcore_HD",BearTV_hardcore_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/96db7ad3615a5df30d65364e08142300/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_interracial_HD",BearTV_interracial_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/404f2f17515a090c34091d29a59c4dcf/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_japanese_HD",BearTV_japanese_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3691198407c1293b02cc813c62b26f29/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_kissing_HD",BearTV_kissing_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f70875b80f60d0157a8229f8c29ed597/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_lesbian_HD",BearTV_lesbian_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/395de55fd8b0e4e0db4d3f6d4d71d121/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_lingerie_HD",BearTV_lingerie_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/cb508e17f49d14df2c6a95ce56c3f977/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_long_hair_HD",BearTV_long_hair_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f952c19137aa7437de020e49d8967d72/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_masturbation_HD",BearTV_masturbation_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7ca8062fa00eae54978a13a87c6934f3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_mfm_HD",BearTV_mfm_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/774cbec22b5c096fef6212326392f253/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_milf_HD",BearTV_milf_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a18f6a3dfaa67c88b5b6bb5af720a20f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_orgasm_HD",BearTV_orgasm_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/56e70a5664f566ef0963ba0e319d2461/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_outdoor_HD",BearTV_outdoor_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3cb13156e1027cb85b21346e1505739b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_peeing_HD",BearTV_peeing_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e028fae9bd2984219e0aec1ed1d471bc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_perfect_ass_HD",BearTV_perfect_ass_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e625ecd420b6f80924189943134f6bcc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_petite_HD",BearTV_petite_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5b26a807f721679964bc86719a0e4770/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_pov_HD",BearTV_pov_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5e846210cd76771388cab4787e148fb5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_public_HD",BearTV_public_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/822cd253888bd3a10c44b8709ab9961f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_pussy_licking_HD",BearTV_pussy_licking_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/44137b6fad36febc43778eeb7dd400ed/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_reality_HD",BearTV_reality_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/899849622718a09caf637e7641504900/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_redhead_HD",BearTV_redhead_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8b8c9571cadb88ea56fd9e4332f67eda/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_riding_HD",BearTV_riding_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0db4af0114135b4e915d0d8b519e9a2b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_rimming_HD",BearTV_rimming_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c0292d0e23dda5e27dcfb1cd39f60897/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_romantic_HD",BearTV_romantic_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/cdf46cb89454248fa42c39cbd5579894/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_russian_HD",BearTV_russian_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9c949bddfc350d59e888efeec38b4b3b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_shaved_HD",BearTV_shaved_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a677a029cbb4c302e0009f0437b6ccab/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_skinny_HD",BearTV_skinny_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/737a56b0fdb29cfb08195566afe65a21/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_small_tits_HD",BearTV_small_tits_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/977ad9d45f649b23b659fcc965712a0e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_softcore_HD",BearTV_softcore_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/81b6793cb805fef97823929225d2a348/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_solo_girl_HD",BearTV_solo_girl_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e2455780ec643a7c6ed9baac34f3cef0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_squirting_HD",BearTV_squirting_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/38dd0e036848258d66ec4db968c6ddf2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_stockings_HD",BearTV_stockings_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/db96a76fd312fcd746c79680fc969aef/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_strap-on_HD",BearTV_strap-on_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c272f78e0fa3151d4ddb59697c7a3c30/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_striptease_HD",BearTV_striptease_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a2de2ac32f7184063d820913c5a34ffd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_swallow_HD",BearTV_swallow_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/eda545946dcadc27f72df777b5f26cb9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_teen_HD",BearTV_teen_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/efa2c9f3d4dad4fd87dc35f1080aafe0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_threesome_HD",BearTV_threesome_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9795070ab1af3a06683a86f830ae1077/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_toys_HD",BearTV_toys_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6e7a2dc43f46e2dc4f6f87a3543fea07/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BearTV_wanking_HD",BearTV_wanking_HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a78507e56caf3d1c07c64a89bb09f8c9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0006" group-title="PLAY-X  Золотая коллекция СССР",Play-x Вокруг смеха
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6b3b9a6ddb739ea6b3984e9038c33ede/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0001" group-title="PLAY-X Открытия и знания",Play-x Космический
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/888b19a43b151683c87895f6211d9f86/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0068" group-title="PLAY-X  Мир мультфильмов",Play-x Гравити Фолс
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f0c9ef3b1fc7850307d5b406a8551402/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0071" group-title="PLAY-X Зарубежные актеры",Play-x Стивен Сигал
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c70d790e160ea5eed3760a7435aee3d8/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0014" group-title="PLAY-X  Музыкальные каналы",Play-x Дискография Михаила Шуфутинского
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/07a8e31c03ce18180509eeb3107b8f77/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0004" group-title="PLAY-X Развлечения",Play-x Ералаш
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0591b59c1bdd9acd2847a202ddd02c3f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0007" group-title="PLAY-X  Золотая коллекция СССР",Play-x Голубой огонек
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f15cea39f11dc0371cfb9a4b7b1c38d5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0088" group-title="PLAY-X  Мир мультфильмов",Play-x Русалочка
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c64306c91d63dfeed553ccc9e3ba29bc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0075" group-title="PLAY-X  Мир мультфильмов",Play-x Маша и медведь
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/57f689d614ab6b5bf94a06a957faba9a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0106" group-title="PLAY-X Зарубежные актеры",Play-x Жан-Клод Ван Дамм
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d102a5e24978f472c57411fb2d5a04a7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0089" group-title="PLAY-X  Мир мультфильмов",Play-x Гуфи и его команда
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5eee9aac457a64b9e65f06d03cb69155/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0083" group-title="PLAY-X  Мир мультфильмов",Play-x Утиные истории
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1678935c1983b059f61fc7e3564ce3b4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0145" group-title="PLAY-X  Российские сериалы",Play-x Байки Митяя
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/318fb6b0fd6eb7ef86613797123429db/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0125_02" group-title="PLAY-X  Мир мультфильмов",Play-x Уолтер Мелон
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/56681d7faf2838115a658d49966be2bf/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0218" group-title="PLAY-X  Наши звёзды кино",Play-x Леонид Куравлёв
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f3fec7b5757f10b380bbcf7b5ac7e9fd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0311" group-title="PLAY-X Зарубежные актеры",Play-x Кэмерон Диас
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6d0cefe4c0ded1cd8ff2da4e69475dc5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0177" group-title="PLAY-X  Музыкальные каналы",Play-x Ленинград
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e45221fa88c60d0fd12174acbfd8676d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0312" group-title="PLAY-X Зарубежные актеры",Play-x Леонардо Ди Каприо
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/49df9bcdc4525530de9dbd9e677fe9e4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0319" group-title="PLAY-X  Мир мультфильмов",Play-x Футурама
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/535bd5a2a206638a84a2a049d0ca1326/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0320",0320
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1b8ba0b107410f67c70ab6ed4abf4e0e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0329" group-title="PLAY-X  Музыкальные каналы",Play-x Бутырка
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d50fa4fb20b1ca542cbec097b94ea566/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0326" group-title="PLAY-X  Мир мультфильмов",Play-x Фиксики
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b9270ef103a6a5d4d21a75330111fd65/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0342" group-title="PLAY-X  Наши звёзды кино",Play-x Данила Козловский
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a215d101f52fa26a317516a3d09ac18f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0101",0101
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/07334386287751ba02a4588c1a0875db/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0345" group-title="PLAY-X Зарубежные актеры",Play-x Майкл Дуглас
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/838c38dbeff87f31a28df4361ea64117/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0332" group-title="PLAY-X Развлечения",Play-x Осторожно Модерн
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/105068fe92543bdd1ff1938e3abfec9c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0118" group-title="PLAY-X  Российские сериалы",Play-x Ивановы-Ивановы
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/824d377a3a802d8610310c6fbb207f64/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0369" group-title="PLAY-X  Мир мультфильмов",Play-x Человек-паук
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f0fccd7fc4de68f4ca4e2cc29a636b10/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0374" group-title="PLAY-X  Мир мультфильмов",Play-x Том и Джери
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a956e9862a5a8d092a8a42ea0314098a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0375" group-title="PLAY-X  Мир мультфильмов",Play-x Масяня
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/346a68f6026af633374aa3b3bd78baa9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0416",0416
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/adfaab87038c95002ab05463e7432016/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0425" group-title="PLAY-X  Наши звёзды кино",Play-x Михаил Пуговкин
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0a93e35bd80e112fb28157d3c43574ab/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0411" group-title="PLAY-X  Музыкальные каналы",Play-x Дискография ДДТ
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d20bdc364b3d7dfdcd81be5a3fd192d0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0428",0428
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/fc09a3b3fbea791b2aec4b258c813a8e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0429" group-title="PLAY-X  Мир мультфильмов",Play-x Секретные материалы псов-шпионов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1f5e0b0c7f0baac5bf80d43beb3d259f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0630" group-title="PLAY-X  Наши звёзды кино",Play-x Сергей Бодров
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0afacdfb4675ed9d546418e96b2bb84b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0652" group-title="PLAY-X Зарубежные актеры",Play-x Маттиас Хьюз
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b839bd90b5ee5317180389d8c56e51d9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0371" group-title="PLAY-X  Российские сериалы",Play-x Кухня
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a409de7755d9c7102136ff66cc0d66cd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0353" group-title="PLAY-X  Российские сериалы",Play-x Бедная Настя
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/33f7e4d76c419661b51b5859f35c4168/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0445" group-title="PLAY-X  Мир мультфильмов",Play-x Приключения мишек Гамми
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c73b27ea7035f3090bda6ae8e27bfbd2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0800" group-title="PLAY-X  Мир мультфильмов",Play-x Чип и Дейл
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0cf4b3fbdcb84810dfb47fa2f6e8b28c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0809" group-title="PLAY-X  Мир мультфильмов",Play-x Чудеса на виражах
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3bd62f7f9ccb2821f5330bd3a68629ed/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0801" group-title="PLAY-X  Мир мультфильмов",Play-x Аладдин
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/21a450ca63e673188f62d47608211457/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0920" group-title="PLAY-X Зарубежные актеры",Play-x Дольф Лундгрен
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/893e31ea586330e0d42f7700adce9176/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0913" group-title="PLAY-X  Музыкальные каналы",Play-x NIRVANA
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0ef332778b21dff8648db320fa9fe790/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0811" group-title="PLAY-X  Мир мультфильмов",Play-x Ми-ми-мишки
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7ef45737ddac485934ae911a6da81152/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0810" group-title="PLAY-X  Мир мультфильмов",Play-x Черный Плащ
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6a8328b1da171410d67e3c0eb4c1904b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0938" group-title="PLAY-X  Музыкальные каналы",Play-x Михаил Круг
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/eb61b2cab0eaa2b6cb7a9d60b58b8391/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0965" group-title="PLAY-X  Мир мультфильмов",Play-x Таракан-робот (2002)
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2aeb24e696c8ef396f2a2f61d591efbe/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0964" group-title="PLAY-X  Мир мультфильмов",Play-x Котопес
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/52e14d4cc5cca185ff0433aa87e40a00/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0970",0970
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/79b717a5233485dcbfcd40edf068b091/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0967" group-title="PLAY-X  Мир мультфильмов",Play-x Что с Энди?
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b45b7e6ad85ce1d849f7f294c10d1028/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0978" group-title="PLAY-X  Мир мультфильмов",Play-x Детки из класса 402
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/af6dab2207e14431a4137029b4dbd46f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="1008" group-title="PLAY-X Развлечения",Play-x Махинаторы
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9aaf689fbcdfe9f64a071f9cbe28ae44/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="1402" group-title="PLAY-X  Мир мультфильмов",Play-x Ну погоди
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5626696e19ac4b81318bf2bdc4af05ef/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="2024002" group-title="PLAY-X  Наши звёзды кино",Play-x Всеволод Санаев
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4adebc187bcea735b41c600c717f6072/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0968" group-title="PLAY-X  Мир мультфильмов",Ким Пять-с-плюсом
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3349052316310cb2724213a3e74b650f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0980",0980
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/48ae4e7038dd28e9c4d1a945975e41b1/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="1005" group-title="PLAY-X  Музыкальные каналы",Play-x Ария
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7f861bcee185de001377d79e08af62e9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="26164" group-title="PLAY-X Зарубежные актеры",Play-x Тони Джа
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/14ea68eaea1712c06771b38e1efb490c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3015" group-title="PLAY-X Зарубежные актеры",Play-x Синтия Ротрок
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b45cc3f5b6b666583e940b6c7f9c4ec7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="28577" group-title="PLAY-X  Мир мультфильмов",Play-x Жизнь с Луи
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1462987425a7ff406f15e625b8310d85/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3021" group-title="PLAY-X  Мир мультфильмов",Play-x Розовая пантера
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/77880b4f302a36fb79138cc933ab4d2c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3045" group-title="PLAY-X  Мир мультфильмов",Play-x Тимон и Пумба
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1d2db6db4635c05a0902d6f8cb10be58/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3041" group-title="PLAY-X  Мир мультфильмов",Play-x Симпсоны
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/33c64aa73045b193fe39bdd2426822b0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="24235",24235
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/66cd6365157cda4e7e433edf451acaaf/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3044" group-title="PLAY-X  Мир мультфильмов",Play-x Охотники за привидениями
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/374313d96f3fe2b592fd9c2876e8d7ee/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="30454" group-title="PLAY-X  Мир мультфильмов",Play-x Барбоскины
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f5a970538dd0764fb01235f8a9656bd2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3070",3070
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/557fe9494c53f97663a1dc92ae8a1d4b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="59036" group-title="PLAY-X  Наши звёзды кино",Play-x Вячеслав Тихонов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/aeb8e2c770bc538824739b08591e2d7d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3051" group-title="PLAY-X  Мир мультфильмов",Play-x Новая семейка Аддамс
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9532f197bbc85d99b5be01eb362f1314/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="30695" group-title="PLAY-X  Мир мультфильмов",Play-x Пингвины из Мадагаскара
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4913e1b6a4f83cb386f2090c0fa2973e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0021" group-title="PLAY-X Развлечения",Play-x Женские истории
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ab4cbdd8d697c57b18419764dffd2f4f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0314",0314
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8901e5df06abf35b898199e4b78a8376/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0318" group-title="PLAY-X Зарубежные актеры",Play-x Уилл Смит
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9f79d46789159fde2ce018beb8417f80/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3046" group-title="PLAY-X  Мир мультфильмов",Play-x Финес и Ферб
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3a1e774a8ea4f3f402fb14450653c20d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0335" group-title="PLAY-X  Российские сериалы",Play-x Папины дочки
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/29dc615b45dc8319ee4883e8cfaab3c1/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0461" group-title="PLAY-X  Наши звёзды кино",Play-x Леонид Ярмольник
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/41b2f8be231664a4c0cfa2bf3b2eb379/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0364",0364
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b9ff439e33f8f6f58616593936746d86/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="2024007" group-title="PLAY-X  Наши звёзды кино",Play-x Нина Гребешкова
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/adafe0865f4fc2dc3e4c6b416ab47e2f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="53442" group-title="PLAY-X  Наши звёзды кино",Play-x Георгий Юматов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9fdcc93d4770c83f35b88b57de76c838/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0028" group-title="PLAY-X  Музыкальные каналы",Play-x Авторадио
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/fb363655ec3dc201f91e04702997a052/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0052" group-title="PLAY-X Зарубежные актеры",Play-x Сильвестр Сталлоне
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a62aef6bb252cddd3bba35aa52968f35/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0013" group-title="PLAY-X  Золотая коллекция СССР",Play-x Программа Время
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/18303683dba5587003399c2103c2cbd8/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0207" group-title="PLAY-X Развлечения",Play-x Намедни
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2e3c969e2e9b367ade00279743f88ea0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0399" group-title="PLAY-X  Музыкальные каналы",Play-x 80's Best Euro-Disco
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6b526efdf8ea5bfb30905d5bfa20975c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0406" group-title="PLAY-X  Наши звёзды кино",Play-x Валентин Гафт
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a90ef855d6ad7ff0a716e37f45f300fe/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0410",0410
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/79d9d8f002c1c955fa0d21eeaaf2ebf0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0426" group-title="PLAY-X  Наши звёзды кино",Play-x Виктор Сухоруков
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ff641dab77828ef509ed6cafa6e79dc6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0633" group-title="PLAY-X  Наши звёзды кино",Play-x Гоша Куценко
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c08d5a83d498a3aab505c03861563d66/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0981" group-title="PLAY-X  Наши звёзды кино",Play-x Фёдор Добронравов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/63f1a85281a34ba507605096fec513ea/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="10004" group-title="PLAY-X  Золотая коллекция СССР",Play-X Айда!
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0d9a5484f79ebe89bed064cf5f71ba25/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="2024003" group-title="PLAY-X  Наши звёзды кино",Play-x Галина Польских
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2ddc5507a3b75b10009ba9978f082cfc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="2024005" group-title="PLAY-X  Наши звёзды кино",Play-x Любовь Полищук
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/fa4dfb310acfb6ac2afa9dd835afb163/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="2024006" group-title="PLAY-X  Наши звёзды кино",Play-x Михаил Кокшенов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/65424a105da9e6b03107f497d508998e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="9011" group-title="PLAY-X Развлечения",Play-x Орел и решка
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/bb9d66043f7cbf30f9bb3d8b28885b46/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3035" group-title="PLAY-X  Наши звёзды кино",Play-x Савелий Крамаров
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/923af4835de7a46ff706aea75ff4ce19/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="2024008" group-title="PLAY-X  Наши звёзды кино",Play-x Роман Мадянов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6b6255232c132b5bbd6a8cc76a859138/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0315" group-title="PLAY-X Развлечения",Play-x Однажды в России
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/63075cf5a34e6685ffb9be2e009b5ece/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="86322" group-title="PLAY-X  Наши звёзды кино",Play-x Иннокентий Смоктуновский
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2aecf436330a44377f78cdcba37944a4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0017" group-title="PLAY-X  Золотая коллекция СССР",Play-x Советские ВИА
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1ca028f07214879e7a13ac5fddab2db2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0251",0251
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e0799b5b526a8866b02243691e20c51c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0254",0254
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f91e809d09b87c8d7109e4b5ca571a7d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0255",0255
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b7686d069aab32cc5aee69c6d3bf3382/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="65710-inspektor-gavrilov-2024" group-title="PLAY-X  Российские сериалы",Play-x Инспектор Гаврилов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/dd284b1793445111c339483d8a1127fd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0256",0256
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/66d822f46268b6bb664de5f7f05116ef/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0261",0261
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d28b14ca8d4bbb92db87e666ec24f071/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0267",0267
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8a64c2d1d473225bba86b4eb48fabb3a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0272",0272
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0cf4dc43edcbd55b07a040907cd671f9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0276",0276
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0436f04906a1584182dbb5216133993f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0465" group-title="PLAY-X  Наши звёзды кино",Play-x Ролан Быков
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ebb173baaefae6cb46b2d68fcdc30f9d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0631" group-title="PLAY-X  Наши звёзды кино",Play-x Марат Башаров
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5760f930210f3c29331b43c2a06b4908/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0632" group-title="PLAY-X  Наши звёзды кино",Play-x Владимир Вдовиченков
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7aab5fc6e3095892f16301309afd238f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0003" group-title="PLAY-X  Музыкальные каналы",Play-x UFO
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/446e21f212ab200933c4c9a0802e1ff0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0636" group-title="PLAY-X  Наши звёзды кино",Play-x Павел Деревянко
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ec2b1d10856c6f96729fda6015079743/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="2024011" group-title="PLAY-X  Наши звёзды кино",Play-x Сергей Юрский
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/111af6b0ab038bd322fbda18e9da0c01/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012505",012505
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9c911557c57d5e6673fe16fcd30ab644/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="32238" group-title="PLAY-X  Наши звёзды кино",Play-x Сергей Бондарчук
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5c5072c829cc2c149501e31e10b786a5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012509",012509
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1e94939d2f92def62a2ed436a505649c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0263",0263
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/af87e2727e415fe8b35654666ca9a3b5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3061" group-title="PLAY-X  Российские сериалы",Play-x Жуки
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/31dd3d260bd7e904a35b0c649677d373/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0344" group-title="PLAY-X  Наши звёзды кино",Play-x Людмила Гурченко
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/640de2e4a284f96a08ec116d10d2a24a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0347" group-title="PLAY-X  Наши звёзды кино",Play-x Михаил Ефремов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d1a8801225ff219730258f0ddc1febee/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0379" group-title="PLAY-X  Наши звёзды кино",Play-x Константин Хабенский
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4e11d0f428ccdd796e528abbefb94ced/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0008" group-title="PLAY-X  Золотая коллекция СССР",Play-x Города Советского Союза
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0b6dfcd5427a43a60b0a38360499be09/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0903" group-title="PLAY-X  Наши звёзды кино",Play-x Евгений Леонов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/90a1fb63e15ccfb9ec0fece0d1fb8deb/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0918" group-title="PLAY-X Зарубежные актеры",Play-x Джет Ли
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/462d006b366b57f6f93987aa90cf9cce/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="2024009" group-title="PLAY-X  Наши звёзды кино",Play-x Сергей Филиппов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/24c1ff5af66da4e01aac44681705b509/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0264",0264
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ba9482e50cc91e295b0b966561f5ea61/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0268",0268
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e7a39af5b6630ad0186a0217c33caeba/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012508",012508
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e63e7ea3d67e56286123d750a971603a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0391" group-title="PLAY-X  Российские сериалы",Play-x Девушки с Макаровым
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0793f50bdd18a916fbe84386387333dc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012510",012510
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2998a713dc311239fc27f548f7fc3d69/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0402" group-title="PLAY-X  Российские сериалы",Play-x Восьмидесятые
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2612d391c1eb9a05beb967f1f2adaf21/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="15923" group-title="PLAY-X  Наши звёзды кино",Play-x Юрий Яковлев
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a55d74fbbf5d78dbed3e28fc87de9f94/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0024" group-title="PLAY-X  Криминал",Play-X Слово пацана. Кровь на асфальте
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c966f403ce929095c4f40667927fcdff/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0323" group-title="PLAY-X Развлечения",Play-x Выжить любой ценой
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e4a4aab8c43be193a25705e0c0062ade/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012507",012507
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ffcdc50c02b5776cb572730c4542605e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0259",0259
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/74bf338f981fdc8b695aad3b392a5008/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0928" group-title="PLAY-X  Российские сериалы",Play-x Старый Универ
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9642cc69668e22a357d0ae826b52dde2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0262",0262
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9bc7757cecd26b77ee84dd3f85bc3872/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0266",0266
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/16e46c0fa2ce045ea06b796617d893e5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0270",0270
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b93d71ef7237ef30c1d2a4870d74abbc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0271",0271
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1165b53b31cb96b2f3f7f5a8476deee4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0277",0277
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7ad191d07ed73b128a44274bb2c045f5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0059" group-title="PLAY-X  Зарубежные сериалы",Play-x Игра престолов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a5c52f1e04c85b78e6166824d435d387/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="10005" group-title="PLAY-X  Криминал",Play-X ЮЗЗЗ
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a1c5f5584e304e6cf402ea7924ee66c0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="95446" group-title="PLAY-X  Наши звёзды кино",Play-x Олег Басилашвили
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/69775a1895ff2aa4e65a607a4efafd65/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0422" group-title="PLAY-X Развлечения",Play-x Top Gear (Топ Гир)
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f8b40ff421c5607a72a3850306b3e25c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0274",0274
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/95c7ba9587e609634116d17b2925b4cd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0301" group-title="PLAY-X Развлечения",Play-x Comedy Woman
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ddb1369d147b442dd34d5a1b000084cd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0427" group-title="PLAY-X  Наши звёзды кино",Play-x Лев Дуров
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e4782cfc2b471cd4e24686f692188416/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0449" group-title="PLAY-X  Наши звёзды кино",Play-x Евгений Евстигнеев
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/670ef7419ae836cb017558926b6147a6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="10007" group-title="PLAY-X  Золотая коллекция СССР",Play-X Дети перемен
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9dddde7e9531b9f9375090d34d68df60/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012506",012506
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/536f32a277a6e10dec0fffea37d36055/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0253",0253
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/16b70c101680a27c4eb17f91d910ce25/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0125" group-title="PLAY-X  Российские сериалы",Play-x Солдаты
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/179f912d515ddb97a08feeb4e3769961/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0265",0265
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/578e4bd03f087496a8675f4504ae00f6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0710" group-title="PLAY-X  Российские сериалы",Play-x Не родись красивой
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/99ad29570b3a5aa7a7263eb4ea0f7e25/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0333" group-title="PLAY-X Развлечения",Play-x 6 кадров
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e73a36f8264731f64049b86564604e67/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0644" group-title="PLAY-X  Наши звёзды кино",Play-x Владимир Епифанцев
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3ed69525e7786aea123072900caf9bdc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0327" group-title="PLAY-X Развлечения",Play-x Городок
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/caaf270a80c67e71173cc32120e46364/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3031",3031
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/85a915d17097bdeb601dedc2e72ce795/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3049" group-title="PLAY-X  Наши звёзды кино",Play-x Янковский Олег
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ad4482a76b4a2e25de6357e0fb24d9b1/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012511",012511
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c7b096a34a02de8ed322255bf6fcb175/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012512",012512
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/daa5b05151de9e5f84ba3deb6e531b41/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012513",012513
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/291b7b9ec9bbf75aa464800bc497368a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012514",012514
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2bf556e85c913fc238f89b6c187ffd9a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0250",0250
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/59039885eb99ffae1e5544c097d8462f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0257",0257
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5816650b55058d75a97b310299657189/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0094",0094
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9b289a732696df98d68f57859b534364/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0258",0258
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/36fdc53642d31d9b24cf3439ad9b3982/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0269",0269
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/17a8d174f2f1a1112876c54f7984cbc5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0273",0273
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e34b54d75f1dd06a9b6f3f626507d681/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0275",0275
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d3a780f832d288bd44a79551a67966f6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0438" group-title="PLAY-X  Российские сериалы",Play-x Боец
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/fbec2381b1969558cc7b99cb3601c8f4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="10006" group-title="PLAY-X  Криминал",Play-X Банды
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a6c9b0f863d3c2056830114bb5edc235/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0121" group-title="PLAY-X  Российские сериалы",Play-x Воронины
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1b5dae7d0665b854991304a139eeb289/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0979" group-title="PLAY-X  Наши звёзды кино",Play-x Надежда Румянцева
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8d22b53ec9e58f2d98ae22d2b4139bc3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0424" group-title="PLAY-X  Наши звёзды кино",Play-x Николай Караченцов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a54641e4a7cb9e44720c8d0d53b640ce/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0252",0252
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f2eb4aa8e965fdfd8598a4aa16421deb/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="25279" group-title="PLAY-X  Российские сериалы",Play-x Домашний арест
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/01fc7a1fefb0c2ca24f42b5cee9af85d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0643" group-title="PLAY-X  Наши звёзды кино",Play-x Олег Табаков
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/21d2c55642d3e4ac09401b13ed8cfd5c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0917" group-title="PLAY-X  Криминал",Play-x Бригада
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e614c56a130dd5c63280ed4f4fce9a3a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012515",012515
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/96c1960f4d2c67ce5f0b7c5c9913e464/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0260",0260
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7973b6d32242060a4c4c4caba71b8782/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="10008" group-title="PLAY-X  Криминал",Play-X Закон каменных джунглей
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/39346d4953adbb253889a404644dbec6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0047" group-title="PLAY-X  Российские сериалы",Play-X Чернобыль
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6db6d9b0f41a42a49054afd5bc947355/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3039" group-title="PLAY-X  Российские сериалы",Play-x Полицейский с Рублевки
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/508d030c81626ebe8bd8961bd75059db/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0922" group-title="PLAY-X Зарубежные актеры",Play-x Крис Коламбус
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/207fd47ed6a8671043e9f79626bb8826/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0054" group-title="PLAY-X  Золотая коллекция СССР",Play-x Одеська Кіностудія - Золоті кінохіти // Golden Movie Hits
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/05f5f4ae05301a3964df5b931586186d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="10009",10009
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/53a84293ab3ff273bdda0995aa97b22d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3037" group-title="PLAY-X  Российские сериалы",Play-x Интерны
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/bd4d4fc8c94a454ae07e3c08b0a33a89/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0929",0929
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/58f80cb81ed4b05cedac165d4ab30fd9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0341" group-title="PLAY-X Зарубежные актеры",Play-x Гойко Митич
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5a040a181795f3a2b842a51b0cf2518a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0107" group-title="PLAY-X  Наши звёзды кино",Play-x Леонид Гайдай
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0c3d5517d7fe7feafefb2e59f5e1a982/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0169" group-title="PLAY-X  Наши звёзды кино",Play-x Алексей Балабанов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/389c8e08359f04c3e38a7a5d64dbade9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0386" group-title="PLAY-X  Зарубежные сериалы",Play-x Мисс Марпл Агаты Кристи
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3d3e74d0148d98b4405ebf4ece8d07d0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0911" group-title="PLAY-X  Наши звёзды кино",Play-x Андрей Миронов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/bdc9fc73f65aece77761e33bcb3bc557/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="60559" group-title="PLAY-X Зарубежные актеры",Play-x Боло Йен
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f22d4fabcbd91fd8086159d93302941a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0352" group-title="PLAY-X  Наши звёзды кино",Play-x Андрей Панин
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/dd8b53dfa0b3b2dbb4b87827522ec9aa/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0645" group-title="PLAY-X  Российские сериалы",Play-x Сериал Крот
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b854d216dc71e414c2cd9da9bead0d3b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0026" group-title="PLAY-X  Музыкальные каналы",Play-x ХИТ за ХИТОМ 90-х
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3d2a77498be8e034707ccd441fe829e6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0012",0012
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/84b2a5d834daee2fff7eb5e31f44ba68/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0362" group-title="PLAY-X  Зарубежные сериалы",Крутой Уокер
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b38155ebd3183740733b44d9b6172dfa/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0019",0019
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5e5dca63a627cc52986d9e4cf1ed3307/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0045" group-title="PLAY-X Зарубежные актеры",Play-x Квентин Тарантино
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b957fa067ff694631f4bc55984e9b84c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0340" group-title="PLAY-X Зарубежные актеры",Play-x Андриано Челентано
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7c68568bf76176139cf96c2118d0dd83/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0927" group-title="PLAY-X  Криминал",Play-x Мир! Дружба! Жвачка!
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1bec026ad7b921c876e44e89dd076cd9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0637",0637
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/cbb4bb5282b733efeaaf923c54233e53/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="2024010" group-title="PLAY-X  Наши звёзды кино",Play-x Александр Михайлов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/25c4ad20333796088cae729dde267d22/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="77795" group-title="PLAY-X  Наши звёзды кино",Play-x Михаил Ульянов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/de8020829723bf656ea861a239169825/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0705" group-title="PLAY-X  Российские сериалы",Play-x Дальнобойщики
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5e48fb6a15e3f7e7893a8b1c9f7d0b98/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="1400" group-title="PLAY-X  Российские сериалы",Play-x ЧОП
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/55fdec963805de594b61b2c1692cadc2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0067" group-title="PLAY-X  Мир мультфильмов",Play-x Anime
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1f4c2adb7509559a44fa49bce33f9231/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0108" group-title="PLAY-X  Наши звёзды кино",Play-x Эльдар Рязанов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/61f9dc872774a4ba7e0034069aca7208/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="838052",838052
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/45a31fd51fe4c4a4872a7d55070190a6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0392" group-title="PLAY-X  Российские сериалы",Play-x Милиционер с Рублёвки
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/992582a9b68858f0ae67d3043fdcffa5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0103" group-title="PLAY-X Зарубежные актеры",Play-x Джейсон Стэйтем
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/06843e3f58776ec2eb5e0cc7a44a3c3f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0384" group-title="PLAY-X Зарубежные актеры",Play-x Киллиан Мёрфи
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4cfd6aac9baacd5f5682253733b45e6a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0423" group-title="PLAY-X  Наши звёзды кино",Play-x Андрей Федорцов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ed73aa5fbb8f0e9f11bd3d931b066c00/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="2024001" group-title="PLAY-X  Наши звёзды кино",Play-x Борис Новиков
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/07cc216052542c4cf08d2df2712c39d4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="04548" group-title="PLAY-X  Наши звёзды кино",Play-x Алексей Булдаков
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/05d1fc538cfcc70ad56a16a2913451ad/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="90606" group-title="PLAY-X Зарубежные актеры",Play-x Лесли Нильсен
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/14a68a2126015c1b58514c27b7c32861/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="94342",94342
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f71b8a41146d9e7d3d86159ae3023262/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="47681" group-title="PLAY-X  Наши звёзды кино",Play-x Александр Збруев
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3d1e3c212f2c297a1595d23493b01ab0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0467" group-title="PLAY-X  Российские сериалы",Play-x Ментовские войны
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d7f5543f62e24f9dca664b68f54e3633/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0185" group-title="PLAY-X Зарубежные актеры",Play-x Энистон Дженнифер
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2ba10603e933dc7381e0b33458542346/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0015" group-title="PLAY-X  Золотая коллекция СССР",Play-x Музыкальные фильмы
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4298e3b3ed58c3af466ba112a0fe1e45/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3050" group-title="PLAY-X Зарубежные актеры",Play-x Гэри Дэниелс
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/923460afd903841a21363fb1ae650e8d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0328" group-title="PLAY-X Развлечения",Play-x Дизель шоу
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c7b787ab08c20f73349c13cde7e440c3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0305" group-title="PLAY-X Зарубежные актеры",Play-x Деми Мур
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/eaf493e8af54e4fb893988a51b83b390/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0316" group-title="PLAY-X  Российские сериалы",Play-x Семья
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/37f6d9c7335d7a61a44de3aef5d6c209/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0064" group-title="PLAY-X Зарубежные актеры",Play-x Арнольнд Шварцнегер
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/16b08f787a72d69011e629382a03a096/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0817" group-title="PLAY-X  Наши звёзды кино",Play-x Александр Абдулов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d3cf6b77fdeae5ff43871acc766c91e3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0110" group-title="PLAY-X Зарубежные актеры",Play-x Джим Керри
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a5c3dd48facf21ed5f916d0ae979091f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0635" group-title="PLAY-X  Наши звёзды кино",Play-x Борислав Брондуков
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/695e1e83ad0c981f9cb7417937db42af/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0011",0011
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a8d0b6f0939cfd883251f62b265f971e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3032" group-title="PLAY-X Зарубежные актеры",Play-x Альфред Хичкок
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2acee0ce6421d1b64d86cc141ef89090/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0634" group-title="PLAY-X  Наши звёзды кино",Play-x Андрей Мерзликин
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/de499add35396e7f16954d4fb2d062a4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0717" group-title="PLAY-X  Российские сериалы",Play-x Убойная сила
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a5396c5cbdfad7f0c4a9b763830d0d07/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3030" group-title="PLAY-X Зарубежные актеры",Play-x Эдди Мерфи
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b74b7e3fcb623d805dacf98db27530f8/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="10002" group-title="PLAY-X  Золотая коллекция СССР",Play-x Новогодний Мосфильм
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/56acd2f85500d246e0851f77035f8b44/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0124" group-title="PLAY-X Зарубежные актеры",Play-x Пьер Ришар
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/91b1e240ed103f291c16765cb201a9e4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0309",0309
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5a796fc123ab4b7a692b6c57a8d78c01/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0905" group-title="PLAY-X Зарубежные актеры",Play-x Паоло Вилладжо
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/581abaf0c386fe78d7a2470bbbf4cb78/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0452" group-title="PLAY-X  Российские сериалы",Play-x Зона. Тюремный роман
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a25f5f5b1d12f03738f1e9e18c1e82dc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0924" group-title="PLAY-X  Наши звёзды кино",Play-x Александр Панкратов-Чёрный
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a7dd571718347974f850dc66f8a8f7bb/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0363" group-title="PLAY-X  Российские сериалы",Play-x Мажор
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0885451ca5ae335897fbc03789a28fb4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0925" group-title="PLAY-X  Наши звёзды кино",Play-x Алексей Серебряков
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c356d8945226f7bf825a2f41dce3d8bf/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0339" group-title="PLAY-X Зарубежные актеры",Play-x Ален Делон
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a7502d14f2f3ca2937540068d122a73a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0919" group-title="PLAY-X Зарубежные актеры",Play-x Брэд Питт
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b278d52bfa3225e70001ea4bd9a9070f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0213" group-title="PLAY-X Зарубежные актеры",Play-x Жан-Поль Бельмондо
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f020272c938ba0a213d31613fd5a1a8b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0356" group-title="PLAY-X  Зарубежные сериалы",Play-x Во все тяжкие
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/54478d443b64b6cf347bfec594a70b21/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0072" group-title="PLAY-X Зарубежные актеры",Play-x Луи де Фюнес
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/26511dbf06938e0b4a9d69c1d331e9c3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3033" group-title="PLAY-X Зарубежные актеры",Play-x Джон Траволта
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ea52aa5790c19a98a922996e64238e82/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0368" group-title="PLAY-X  Зарубежные сериалы",Play-x Теория большого взрыва
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/07c0991716e963c37d71bbbe5bc99c82/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0816" group-title="PLAY-X  Наши звёзды кино",Play-x Армен Джигарханян
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6336fe5db32a323ad1d5e65958aff1ea/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0380" group-title="PLAY-X Зарубежные актеры",Play-x Вуди Аллен
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/61b63d9736691ae4fd2a581d61d51398/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0394" group-title="PLAY-X Зарубежные актеры",Play-x Чарльз Бронсон
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1adfa8633a067294c1036fb168c48de3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="16680" group-title="PLAY-X  Зарубежные сериалы",Play-x Пуаро
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4a5125bff3de230201ab0c53b99a6612/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3040" group-title="PLAY-X  Российские сериалы",Play-x Сваты
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4ee813262a515c9aace96ef879e65667/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0813" group-title="PLAY-X  Зарубежные сериалы",Play-x Коломбо
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b7d7525bb8de465f1d0bb4c053a1efda/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0040" group-title="PLAY-X Зарубежные актеры",Play-x Жан Рено
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/22fe047777c4d00ccf83263aeb1b449f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0385" group-title="PLAY-X  Российские сериалы",Play-x СеняФедя
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/02059e26bd77e16172eb1770ca8e9864/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0381" group-title="PLAY-X  Наши звёзды кино",Play-x Владимир Ильин
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d39b2150dc48832fac646205530ecd60/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="10003" group-title="PLAY-X  Золотая коллекция СССР",Play-x Беларусьфильм ДОК
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e162e30a5a4c1e44a7e04fca063c2960/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0731" group-title="PLAY-X  Российские сериалы",Play-x Физрук
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2fb451f9569989e892ced96048464d67/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0441" group-title="PLAY-X  Российские сериалы",Play-x Последний из Магикян
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ba8a7dde0e23984e70ddf83809e1ed49/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0081",0081
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c7c478df6edadc5042295dbe1903a374/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0376" group-title="PLAY-X Зарубежные актеры",Play-x Антонио Бандерас
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/06e66b14df7a100b9a5d9b2ba27cde79/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0100" group-title="PLAY-X Развлечения",Play-x Мир наизнанку
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5e7b571a60a7c187d6a4cb8bbedbe4e6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0027",0027
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6dedf8386a5b7b088bb158f0b27b5090/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0412" group-title="PLAY-X  Российские сериалы",Play-x Ольга
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d83036ffb5b49a153bc391fd12b4a10d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3042" group-title="PLAY-X  Золотая коллекция СССР",Play-x Comedy Club USSR
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/81d566fb189d531865580ffde45ceb61/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0931" group-title="PLAY-X  Российские сериалы",Play-x Мосгаз
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/59cdeed56e59d686c10f6ac7931415b1/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="27566" group-title="PLAY-X  Наши звёзды кино",Play-x Анатолий Папанов
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/cd364418bbc482f7471170963365df11/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0005" group-title="PLAY-X  Золотая коллекция СССР",Play-x Ваш любимый детектив
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1ed8eb363bcd64c52f5f8703ecd46400/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0022",0022
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6e1bd58295f37962db4f0f1631f73a7a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0464" group-title="PLAY-X  Золотая коллекция СССР",Play-x Беларусьфильм ВОВ
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ac489824750e1a1c52c5f379bca9e4db/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0469" group-title="PLAY-X  Криминал",Play-X Чужой район
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/db67268509508c78cebc188e4b4ea4e6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="3038" group-title="PLAY-X  Российские сериалы",Play-x Агент национальной безопасности
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/fba37ae0d72e780855128647aa36ebf4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0117" group-title="PLAY-X Зарубежные актеры",Play-x Брюс Уиллис
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7c6886ff572fd550ea7fb64059a9f708/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0073" group-title="PLAY-X Зарубежные актеры",Play-x Джеки Чан
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/48447a7c808cfe4565663c30d03ed17d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0372" group-title="PLAY-X  Зарубежные сериалы",Play-x Друзья
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/019a0cebd7fd81ec331517b127e86da2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0359" group-title="PLAY-X  Зарубежные сериалы",Play-x Секретные материалы
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/89b2df6dcb6c4c58254b8cf290b9894a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0035" group-title="PLAY-X Развлечения",Play-x Каламбур
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/692296a295db3aa53499f7317ec34a9d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0009" group-title="PLAY-X  Золотая коллекция СССР",Play-x Киностудия Горького
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/44798dd7d0f2c058bff13fdbac8c49b3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="012504",012504
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ba6e1ae97accfa4fd0becbc0a6a8c42a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0400" group-title="PLAY-X  Российские сериалы",Play-x Пес
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3cd7fb32828b99f51cb94fe6a2606a19/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0390" group-title="PLAY-X  Российские сериалы",Play-x Ищейка
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6aad2a32fb03b897090626ee68439171/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0640" group-title="PLAY-X  Российские сериалы",Play-x Кармелита
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d39f0369dcf28ae41948a2cfbe199def/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0313" group-title="PLAY-X  Российские сериалы",Play-x Моя прекрасная няня
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/16d6eb9c4bf648aeb7e584e7b93b11e0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0002" group-title="PLAY-X  Кинозалы",Play-x Фронт
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4fac6dbe26e823ed6edf999c63fab350/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0357" group-title="PLAY-X  Зарубежные сериалы",Play-x Дежурная аптека
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/531d887c57c5b8cbd4be4a53963c343b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="74096" group-title="PLAY-X  Российские сериалы",Play-x Светофор
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f17b37ac52fba4486442b86b90a2cf25/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="00109" group-title="Play-X ТК VID",Play-x Смак с Андреем Макаревичем
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/87cc8d47cbd2b569fa45824881dc6d8e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0387",0387
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/cd6ce1cd0f0045f9c337875de8fba469/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0367" group-title="PLAY-X  Российские сериалы",Play-x Склифасовский
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/08f06fb1432bdddc85aa9e02f292539e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0010",0010
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0b08e3dcc50fe4e5cee9b0b3a671a8db/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0382",0382
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a93b0c7a56ae60657b0186bb3adc7f41/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0306" group-title="PLAY-X  Российские сериалы",Play-x Счастливы вместе
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7e831593833c68e3f2f6323a7d176d98/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="0930",0930
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/25636ecf995898a35b0d63c25a9db541/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_mult_animatsiya" group-title="Bear TV UA",Bear TV Мульт Анімація UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3fec3b82ae433ec2195c1c942925e9a8/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_mult_dytyachyy_svit" group-title="Bear TV UA",Bear TV Дитячий Світ UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/df5f4e3114b103e5157c975d7ebe53c5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_mult_24" group-title="Bear TV UA",Bear TV Мульт 24 UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/224a4b88d2eb598810372cca7f3425d7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_mult_hit" group-title="Bear TV UA",Bear TV Мульт Хіт UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/476543baa4fadc1805e4248aaad16e99/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_mult_kids_kino" group-title="Bear TV UA",Bear TV Kids Кіно UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/44fd1a47dfd254007e480fc53dda31c6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_mult_malyy_ekran" group-title="Bear TV UA",Bear TV Малий Екран UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2eb47122f775e70cc342597c84439b1f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_mult_miks" group-title="Bear TV UA",Bear TV Мульт Мікс UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f6f4018485edef2e8411f3fa71ea3aa1/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_mult_simeyni" group-title="Bear TV UA",Bear TV Сімейні Мульти UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d1eb4bbeee446f93f3704a00d2298cda/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_mult_svit" group-title="Bear TV UA",Bear TV МультСвіт UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f6211775279c4fda9d86a00fca1e3d75/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_mult_zal" group-title="Bear TV UA",Bear TV МультЗал UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a9b36abbaf8f44ffcbf56048fa30d046/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000856_Ruskino",000856_Ruskino
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3aa84374bd6468dabfc320b8d07759bc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_legendy_kino" group-title="Bear TV UA",Bear TV Легенди Кіно UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/037803b50c21d2f82c8d89ed37f1fff2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_megafilm" group-title="Bear TV UA",Bear TV МегаФільм UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3feb4aed1aa081cbcc49614df2e505e2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_movie_ua" group-title="Bear TV UA",Bear TV Movie UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c9b4750ee508dadd08be8c62eecb2e38/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_prem_yera" group-title="Bear TV UA",Bear TV Прем'єра UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/525696f9cea6e6b65ec109f971bdb2ed/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_nichnyy_seans" group-title="Bear TV UA",Bear TV Нічний Сеанс UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1d51ad24604872916f38c87463e20516/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_seans_24" group-title="Bear TV UA",Bear TV Сеанс 24 UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a8947fececefd344f1200af6fbcb8830/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_simeynyy_vechir" group-title="Bear TV UA",Bear TV Сімейний Вечір UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e42bdc255ef6184c1cab506a4df5e277/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_svit_kino" group-title="Bear TV UA",Bear TV Світ Кіно UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/96df5396a4c1d54f88c5fb9439026304/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_top_kino" group-title="Bear TV UA",Bear TV Топ Кіно UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/fd48ef6412d6a1dbdbdad8167fd52bd2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_ulyubleni_filmy" group-title="Bear TV UA",Bear TV Улюблені Фільми UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2fb4353c1962a67f6d8d16dbd793f0a9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_ukrayinskyy_seans" group-title="Bear TV UA",Bear TV Український Сеанс UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/25a84c08c6e3b01d53222d2e6a066002/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_vechirnye_kino" group-title="Bear TV UA",Bear TV Вечірнє Кіно UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/af3545ba623eee3f84fbd4577cdcace4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_velyke_kino" group-title="Bear TV UA",Bear TV Велике Кіно UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/312c25ef696ad91c5c6c77aa651e829f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_velykyy_ekran" group-title="Bear TV UA",Bear TV Великий Екран UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0a2aaba1298ec738baacbef504e3a453/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_vybir_glyadacha" group-title="Bear TV UA",Bear TV Вибір Глядача UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1a1478c9662c886db8a6f6aaed663d1f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_zolota_kolektsiya" group-title="Bear TV UA",Bear TV Золота Колекція UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/72133a297545ddc9b0a033b6c028f569/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000222_FilmZone" group-title="Bear TV RU UHD",Bear TV ФильмЗона RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/bec4b1253205d1bb45ec288c139a9a5f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000139_FilmGalaxy" group-title="Bear TV RU UHD",Bear TV Галактика Кино RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4feae3adbbe2397a29d89f34da7a89a9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000131_PremiereLive" group-title="Bear TV RU UHD",Bear TV Премьера Live RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5d97a6c6f19704236e538e2c9db62332/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000133_LegendsEkrana" group-title="Bear TV RU UHD",Bear TV Легенды Экрана RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8712fab2b26c3a7403ac15a0e3accf9f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000208_KinoMix" group-title="Bear TV RU UHD",Bear TV КиноМикс RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/590451821dcb13a21b59ac493da509d1/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000216_KinoSvet" group-title="Bear TV RU UHD",Bear TV КиноСвет RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3d2986db346116e5e0e0ac7ba9d9cae3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000225_MovieLine" group-title="Bear TV RU UHD",Bear TV Линия Кино RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/bf445dfc796924a7a9e93f26dd40becb/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000113_KinoHorizon" group-title="Bear TV RU UHD",Bear TV КиноГоризонт RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/df0b85902f836ef16ed0abdff2816c78/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000201_KinoLine" group-title="Bear TV RU UHD",Bear TV КиноЛиния RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a193fb217222095a0ecd55f4953667f0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000141_KinoSphere" group-title="Bear TV RU UHD",Bear TV КиноСфера RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0373c7891aae38634b925a5ea3ccd1d9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000207_FilmPotok" group-title="Bear TV RU UHD",Bear TV ФильмПоток RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9506356007a1f338a586c0160b155b0e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000209_KinoClassic" group-title="Bear TV RU UHD",Bear TV КиноКлассика RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/73ac9c6657e49045759653fe94709b1a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000210_SuperSeans" group-title="Bear TV RU UHD",Bear TV СуперСеанс RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/48b37e09116641fb066a801c5291766d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000211_HDKinoDom" group-title="Bear TV RU UHD",Bear TV КиноДом RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7166287d0af36af2d34a0c23158e007b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000215_EkranPremium" group-title="Bear TV RU UHD",Bear TV Экран Премиум RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/91b437ba6082dae6eca5dacbddf38c14/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000220_KinoMayak" group-title="Bear TV RU UHD",Bear TV КиноМаяк RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/cb763a24e78c95c0784c124b3870a8ff/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000223_KinoEmpire" group-title="Bear TV RU UHD",Bear TV КиноИмперия RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/eb48a6d5d60fa0853962b21a18ea1b85/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000226_KinoRhythm" group-title="Bear TV RU UHD",Bear TV КиноРитм RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2313c7ae4e47a0508ebb6fce9804f992/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000116_KadrPlus" group-title="Bear TV RU UHD",Bear TV Кадр Плюс RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4f9eca4177b0764464c6358034df9fc7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000121_Ekran24" group-title="Bear TV RU UHD",Bear TV Экран 24 RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8171c24c99d0ba7598b81d3bee9e80ec/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000144_BlockbusterTV" group-title="Bear TV RU UHD",Bear TV Блокбастер ТВ RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d487f5938b65d00f3ae76b18f11f391c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000205_CinemaNova" group-title="Bear TV RU UHD",Bear TV Кино Нова RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6934b1c5813fbea0aba1a23f1641d7fc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000214_KinoPortal" group-title="Bear TV RU UHD",Bear TV КиноПортал RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/27ea86fbe218c59ad9e0bdac24666cbc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000224_EkranHit" group-title="Bear TV RU UHD",Bear TV Экран Хит RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5f4b91f8d5ffbfbbd64bbf5a0a5ba214/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000135_MovieWave" group-title="Bear TV RU UHD",Bear TV КиноВолна RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d9d9a2faf4908b16c0def24f7b5448be/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000202_MovieStar" group-title="Bear TV RU UHD",Bear TV КиноЗвезда RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/16dcd2dea09b11df7b065e5658b2a69c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000204_EkranFuture" group-title="Bear TV RU UHD",Bear TV Экран Будущего RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/414e6866460b0d5f42cd836f97eaf4b2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000206_KinoFocus" group-title="Bear TV RU UHD",Bear TV КиноФокус RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3acf92c5ce892863bc20fa17fcc395ae/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000213_MovieNight" group-title="Bear TV RU UHD",Bear TV КиноНочь RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b73865e88e1bb0c012d39980a2774746/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000212_KinoPlanet" group-title="Bear TV RU UHD",Bear TV КиноПланета RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7de3ef9a987499a85c123256c1f94cf7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000219_CinemaTime" group-title="Bear TV RU UHD",Bear TV Время Кино RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/350c289d6d1521c746a0b9a73f4f6022/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000227_Seans247" group-title="Bear TV RU UHD",Bear TV Сеанс 24/7 RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/42ac3f03192ae2f754db52d2259bc6a9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_dobirka_filmiv" group-title="Bear TV UA",Bear TV Добірка Фільмів UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4c68630282f38b6e4e6a1c17526158b6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000110_Filmonavt" group-title="Bear TV RU UHD",Bear TV Фильмонавт RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b16ac5903c15da3d4446c231fc02c6cd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000115_SyuzhetTV" group-title="Bear TV RU UHD",Bear TV Сюжет ТВ RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/856d88608c52bdb12032c663f68cf248/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000117_KinoPulse" group-title="Bear TV RU UHD",Bear TV КиноПульс RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c290d7a2b72056c124c623bd23a2d3f9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000130_NightSeans" group-title="Bear TV RU UHD",Bear TV Ночной Сеанс RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f39e857627f5dfb2325d999a18a11afe/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000132_KinoMarshrut" group-title="Bear TV RU UHD",Bear TV КиноМаршрут RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4a6fe20b6b20b64591b20bbb684de57a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000143_KinoDrive" group-title="Bear TV RU UHD",Bear TV КиноДрайв RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8de552dfdc100b468369966c6e4d443a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000203_KinoArena" group-title="Bear TV RU UHD",Bear TV КиноАрена RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6f9e0c3f1f7f92ea2648e6a2b17bf790/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000217_FilmExpress" group-title="Bear TV RU UHD",Bear TV ФильмЭкспресс RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/bdd76fd6f7fd009b7848c9c417f2d847/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000218_SerialPark" group-title="Bear TV RU UHD",Bear TV Парк Кино RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2186b8f5482d72a949e7a79b20f08030/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000221_KinoBaza" group-title="Bear TV RU UHD",Bear TV КиноБаза RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b583b0a047dee0e23116f28948555669/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000109_SerialHit" group-title="Bear TV RU UHD",Bear TV Хитовый Экран RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/250b4733ae798b8440694c1ef794b24c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000137_CinemaOrbit" group-title="Bear TV RU UHD",Bear TV КиноОрбита RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6f62247520917e59a62dd8874653840b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000199_FilmKanal" group-title="Bear TV RU UHD",Bear TV Фильм Канал RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/36898ff51c21271578d300f4054fb154/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="009999_KinoMania" group-title="Bear TV RU UHD",Bear TV Киномания RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/765920179560b64cfa9553c8f57ad947/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_filmovyy_miks" group-title="Bear TV UA",Bear TV Фільмовий Мікс UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/410c5254dcded55d4424234b18132e4b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_filmy_24" group-title="Bear TV UA",Bear TV Фільми 24 UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b5a61d3be5eef1655bf09df99ec77b48/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinobezperervy" group-title="Bear TV UA",Bear TV Кіно Без Перерви UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ce64aedf5d1c7ee316da6fe803df1e8c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_film_za_filmom" group-title="Bear TV UA",Bear TV Фільм за Фільмом UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a3efad3ab63cc0e58d90e64e741ce96a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinopotik" group-title="Bear TV UA",Bear TV КіноПотік UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3a66abc802a2b7cdb0ffde9b79ae23a4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_filmmaniya" group-title="Bear TV UA",Bear TV ФільмМанія UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/397946023e3c7d10af48dbe20ed4256d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_hit_film" group-title="Bear TV UA",Bear TV Хіт Фільм UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7a8e29b3050d9c78921473648ca6a89d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinokolektsiya" group-title="Bear TV UA",Bear TV КіноКолекція UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/dcc3a3d01dff08c20aecfa6309d2eea7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinohvylya" group-title="Bear TV UA",Bear TV КіноХвиля UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ddf5200a0d1a3a9248ddb789c8d150fa/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinoliniya" group-title="Bear TV UA",Bear TV КіноЛінія UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2104e085e42c5cc2621c86699a862989/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinonastriy" group-title="Bear TV UA",Bear TV КіноНастрій UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/57cf610ad67c3de6be036dbeb164eb82/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinomarafon" group-title="Bear TV UA",Bear TV КіноМарафон UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/dcd93e7373e4c41e452dc9853945bd1c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinoplaneta" group-title="Bear TV UA",Bear TV КіноПланета UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9505dff5f65ddb1d638d91b0bf26172e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinosvit" group-title="Bear TV UA",Bear TV КіноСвіт UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/72f7499583a708562d8ecc61ac01806a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinotaym" group-title="Bear TV UA",Bear TV КіноТайм UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f43196244af72236aa8287c1af0d9614/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinovechir" group-title="Bear TV UA",Bear TV КіноВечір UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/62acf997a9f48abe6a35e86d83830579/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinozal" group-title="Bear TV UA",Bear TV Кінозал UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/dbdcbe7ebfd9199546708ed4baa5ca6a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000105_SerialWorld" group-title="Bear TV RU UHD",Bear TV КиноМир RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/67c8379430e4c25951560002cfb34d57/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_filmovyy_den" group-title="Bear TV UA",Bear TV Фільмовий День UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/074d5edaae0022411c932dc85b8f07ab/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinoatmosfera" group-title="Bear TV UA",Bear TV КіноАтмосфера UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/32d15e9a46e0aad1a34ad9ad3ee85ea3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinoklub" group-title="Bear TV UA",Bear TV КіноКлуб UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/497caed640f9407321a83bfa9bb3bc8c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinoplyus" group-title="Bear TV UA",Bear TV КіноПлюс UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/fd1d78e1cffd46b3e476cb0c37ed56e4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_kinomiks" group-title="Bear TV UA",Bear TV КіноМікс UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/470a43c8b4072c27931bea23a7fb5c43/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bear_tv_domashniy_kinozal" group-title="Bear TV UA",Bear TV Домашній Кінозал UA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/096451c6b75d433a450c4405e9127561/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000104_KinoTime" group-title="Bear TV RU UHD",Bear TV КиноВремя RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/71c844d0ea535196b4f0118886aa549f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000102_GoldenScreen" group-title="Bear TV RU UHD",Bear TV Золотой Экран RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/408f9cefcba5a64b56d1051875aa5664/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000101_MegaKadr" group-title="Bear TV RU UHD",Bear TV МегаКадр RU UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e84821c0ed5abd48c6261d23e556605e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl-21-06" group-title="Play-x UHD",Play-X Резерв
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/95e4a9eeea577588ba51bed5666fc91d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000056" group-title="Play-x UHD",Play-X Музыка советского кино HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0b16c84c643f804169a8948dab72c7a7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000055" group-title="Play-x UHD",Play-X Enigma Relax UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f5777a3f946637d2ee69988cbdc365d7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="DeepMe_4K" group-title="Play-x UHD",Clarity4k DeepMe
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2adceb93354028dd7cb1e1e30f1470b4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="filmy_novyi_god_rus_4k" group-title="Play-x UHD",Clarity HD Новогодние RU
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/60fd82c89b9c3e116e1bd5fc157b3043/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Play-x_265" group-title="Play-x UHD",Play-X H.265
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1e1edc1652ae6d92c2e4fc1fc5dd1184/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000054" group-title="Play-x UHD",Play-X Lofi Dreams UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a68bae7b7d276c6a4fa700e357299994/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Cafe_Jazz_UDH" group-title="Play-x UHD",Play-X Cafe Jazz UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/09109e282d756fde197a59bc4c98a1a0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0011_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 11
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2e9f6bf007c55ab29cd2509bbebbf2e9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000018" group-title="Play-x UHD",Play-X Баскетбол USA HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c68477d0b0f6b47d16127df6f75721eb/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Vintage_Songs_UHD" group-title="Play-x UHD",Play-X Vintage Songs UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/591c4a16d18760f31b35d392df224f47/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Latinmusic_4K" group-title="Play-x UHD",Clarity4K Latin music
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/056ff61a99a52f99b25d10457fcfd24d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000047" group-title="Play-x UHD",Play-X Игра(ТНТ) HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ebb4ef95847f3263720eeeb007dc3997/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000011" group-title="Play-x UHD",Play-X Русская Дорога HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4250041a2c9a323864ef0d88195fa1d5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000009" group-title="Play-x UHD",Play-X Beast Games HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5c95538907fb47cf2bb9057e81bd39e8/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="korean_music_4k" group-title="Play-x UHD",Clarity4K Korean music
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a89ad45ad65a205ff6565ee233642153/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000010" group-title="Play-x UHD",Play-X Последний Герой HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f836f436ed8f47dc82e4fc3b5d4a2ffb/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="comedy" group-title="Play-x UHD",Clarity4K Комедия
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/03fefb8d091a480a00e01405c5c81f29/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="concert_4k" group-title="Play-x UHD",Clarity4k Deep House
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5d8cd4b3bb22d9091a742a583b0ef302/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="martial_arts_4k" group-title="Play-x UHD",Clarity4k Единоборства
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/aec32a5a6106519be71fa8d749fc5257/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="gamefilm_4k" group-title="Play-x UHD",Clarity4k Game Film
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8c3339385c4798621424bb5cd2c4b65b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="ghibli_piano_UHD" group-title="Play-x UHD",Play-X Ghibli Piano UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ccfa1cc55a9b0b552f136a008aa94728/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000032" group-title="Play-x UHD",Play-X Кинозал 14 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d0f0b9f02b4ef66bdccc92eea7873388/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Stunning_Animals_UHD" group-title="Play-x UHD",Play-X Stunning Animals UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/43c81bf558b98eada061a6bac28b82d1/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0001_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 1
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c00407de02544ecf119db9c649a436dc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0002_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 2
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b3759f0977b067aa437c7c6991081ed2/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0003_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 3
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/43a9682f106d593f92875bcd116e1e06/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0004_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 4
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/16e839b5584770f743818782a7ad8b15/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0005_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 5
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9d2a2706dfffe869a610aa4ede5ea315/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0009_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 9
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a9c138af0734b7c4651b42ae6cc13335/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0008_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 8
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5a3bf01098939069871f5aaee9b4c30e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000023" group-title="Play-x UHD",Play-X Кинозал 5 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/17b26a13f02ab5f91d49783930454db6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000024" group-title="Play-x UHD",Play-X Кинозал 6 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/76ede307d250d75b513943c1b011f1ba/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000025" group-title="Play-x UHD",Play-X Кинозал 7 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6fb53cf99da69b910aa03ea5a4748a00/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000026" group-title="Play-x UHD",Play-X Кинозал 8 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2f1465187f2e37def963a9383aca564e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000027" group-title="Play-x UHD",Play-X Кинозал 9 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/62137dccb4a681d1912a398c0ca30880/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000039" group-title="Play-x UHD",Play-X Кинозал 21 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d7ecb01086165c588cd2d9960310fd33/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000040" group-title="Play-x UHD",Play-X Кинозал 22 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8f03d042765c4a2c17b295989d973b6c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0006_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 6
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/329c386b7d47a46808770db5e4a3b193/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="zapal_4K" group-title="Play-x UHD",Clarity4K Запал
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a692f076f7e65230309c249528089a42/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0007_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 7
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1b97863154ec71e37fd40fd9787f22ce/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000003" group-title="Play-x UHD",Play-X География Уральских Пельменей HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/86e0fa410d1c284b13d7b123ff1484fa/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000031" group-title="Play-x UHD",Play-X Кинозал 13 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d26538bf8592e5a526faf3541ada0742/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000033" group-title="Play-x UHD",Play-X Кинозал 15 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7d7da12f5312b3ae3950578086fcb7b8/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000034" group-title="Play-x UHD",Play-X Кинозал 16 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f749b472bc1a8caacdbbf2bee8ec399c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000035" group-title="Play-x UHD",Play-X Кинозал 17 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/43931bacfa1c77fdcc8caac3af1b10be/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000036" group-title="Play-x UHD",Play-X Кинозал 18 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a9ec0e5f63808cddab29f8d5fe08917d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000037" group-title="Play-x UHD",Play-X Кинозал 19 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/3b41db9652a14a6adf47b56359f2931f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000038" group-title="Play-x UHD",Play-X Кинозал 20 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/12d416be077e7f51782f0066ae01d82b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cl_0010_hdr" group-title="Play-x UHD",Clarity4K HDR Cinema MIX 10
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b4ab4713cbb5c42f0299789ec6f3351c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000012" group-title="Play-x UHD",Play-X Уральские Пельмени HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/b2836ea78e1febd7d0e5b8df4e45f4c0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000020" group-title="Play-x UHD",Play-X Кинозал 2 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/30433c9677cda95e828d8c9dd4c59f82/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000021" group-title="Play-x UHD",Play-X Кинозал 3 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7e8a47ab8918fdac8b37d5b2543d75a9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000028" group-title="Play-x UHD",Play-X Кинозал 10 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d73dba8e6f5a8fbc13612599b4bbb874/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000029" group-title="Play-x UHD",Play-X Кинозал 11 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e540edebee548e7b08162e718ed0b740/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000030" group-title="Play-x UHD",Play-X Кинозал 12 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9953822cc3d36c133776a98fde64438a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000008" group-title="Play-x UHD",Play-X Между Нами HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/db8f541d1d1dbf09617227416c0d88fe/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="concert_UHD" group-title="Play-x UHD",Play-X Concert UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4a85a252430f6fbd894ee5ad8ca3cf2c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000005" group-title="Play-x UHD",Play-X Импровизаторы HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/da5fd72f957f98e2c456d54b4288e7be/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000022" group-title="Play-x UHD",Play-X Кинозал 4 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/02f9ffa9ea9f0f2cbad404561c557fd6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="boevik_vhs_4k" group-title="Play-x UHD",Clarity4K Боевик VHS
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/12331d255b4e4b332d3621a71c8d3bb4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000014" group-title="Play-x UHD",Play-X Кинозал 1 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1f5dbbbc4af3816b8ebdafe6d3c458ca/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Sony_Music_India_UHD" group-title="Play-x UHD",Play-X Sony Music India UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8a75f59f60f19d48d029150c96e72c7c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000053" group-title="Play-x UHD",Play-X Украинский кинозал 2 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0103dc6af04d97c67af73e7c922075b7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Ua_muzik" group-title="Play-x UHD",Play-X UA music
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c5bd81896222fbbb3561ba68ab5f3db3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="twilight_aether_4k" group-title="Play-x UHD",Clarity4k Сумеречный Эфир
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/779022ad5d078927f9eb67117669b772/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000006" group-title="Play-x UHD",Play-X 6 Кадров HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7c5d02a26fd24d6fc96f05b33cbf0bcd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="western_4k" group-title="Play-x UHD",Clarity4k Классика кино
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/fc23bf4cdde7f6b42248514a95c05eb5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="travel_dok_4k" group-title="Play-x UHD",Clarity4K Travel blog
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/821253dd6574ee67ec5ef7d5b846def4/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="fantasy_4k" group-title="Play-x UHD",Clarity4K Фэнтези
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/63090615d4c23ee1332defded851fa56/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Walt_Disney_4k" group-title="Play-x UHD",Clarity4K Walt Disney
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/787931e1f1cf45d1d370dbe649289e3d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="childrens_cartoons_4k" group-title="Play-x UHD",Clarity4K Мультляндия
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/fe8dfcb0fe8ecf7ad13e58336d0e70e6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000004" group-title="Play-x UHD",Play-X Военная Приемка HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/77c588483d8834805c7a53c156f2c769/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="adventures_4K" group-title="Play-x UHD",Clarity4K Приключения
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4aaa029ce3e17a05415436a3428097cd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="bollywood_music_4k" group-title="Play-x UHD",Clarity4K Bollywood music
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/938d3c5b39011679fcaa9c39b0fa6b68/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000052" group-title="Play-x UHD",Play-X Украинский кинозал 1 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1dd5223b487da8d4c1fc2a22bf657883/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="military_4k" group-title="Play-x UHD",Clarity4k Русские сериалы
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a125af976ea19f46967f8c9fd3bfb4f0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="MovieNews" group-title="Play-x UHD",Clarity4K КиноНовинки
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5dbc16eb36e3f717d132ed1e850ff25c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="x00002" group-title="Play-x UHD",Play-X Retro XXX
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/bd57c4e9ff74b6cb22385e8e85035be3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="horrors" group-title="Play-x UHD",Clarity4K Ужасы
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/fe77206522d7099f9fbdd665b6f97f51/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="dramas_4K" group-title="Play-x UHD",Clarity4k Драмы
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/70ce3a42b88c582fbad11d0e3da89337/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Remastered" group-title="Play-x UHD",Clarity4K Remastered music
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c33267f03c2c9b0eba57cc291603e288/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000002" group-title="Play-x UHD",Play-X Про Людей и Войну HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f9200e0934f3c98a0a6b7dcfbc5753aa/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000001" group-title="Play-x UHD",Play-X Тайны Чапман HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a7fda0b61e2047f0f1057d1f5f064c27/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000007" group-title="Play-x UHD",Play-X Легенды армии HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ad621a23bd5c2474c1fe0909a8a38bb5/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="marvel4k" group-title="Play-x UHD",Clarity4K Marvel
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/7c5fb98bea9461b4a36d2521617804a9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="multimir_4k" group-title="Play-x UHD",Clarity4K Мультимир
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9be9cdc14d8e75513ed1117c8d2de06e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000042" group-title="Play-x UHD",Play-X Хиты 90-х HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9e3acb89b9d56624b229a2a8f0811e3b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000041" group-title="Play-x UHD",Play-X Шансон HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9c4898785cfa50cf49cc4022e63cef5f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="family_4k" group-title="Play-x UHD",Clarity4K Семейный
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0605679959a14042eada2777dc1c768a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000013" group-title="Play-x UHD",Play-X 90-E HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/29a4ee71e3c86f7f4c1e73313529a5a0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000046" group-title="Play-x UHD",Play-X Зарубежные хиты HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/16074fc655dfc63eed110563c51be1b6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="animal_world_4k" group-title="Play-x UHD",Clarity4K Звериный мир
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/2a54261cf12dfa6c9232d5c98ea8ab2a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="comedy_ssr_1_4k" group-title="Play-x UHD",Clarity4K Комедия СССР 1
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6c815af6cd18aa04c30e1de11e831aaf/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="anime" group-title="Play-x UHD",Clarity4k Anime アニメ
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/242ab4ac31522e28fb16163c45c0c19e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="retro_hits_channel_4k" group-title="Play-x UHD",Clarity4K Театр
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ba3fa27a893f5a4150cfae42ba3913a3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="asia_4k" group-title="Play-x UHD",Clarity4K Asia
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5d7ba48d25c96ec57e74ee8b23c5fd62/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="youth_comedy4K_265" group-title="Play-x UHD",Clarity4K Молодежные комедии
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/8660ce65c35ea483fd80999df614a3db/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000015" group-title="Play-x UHD",Play-X Кинозал 23 HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/970223359bf46cad4afae71833eaea0d/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Muzyka_Yaponii_UHD" group-title="Play-x UHD",Play-X Музыка Японии UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4fd2a0a70ad9b466ef92eae3a04e7477/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="kinoids_4k" group-title="Play-x UHD",Clarity4K Kинодети Cсср
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4db868d2e396d123a06930326074da8c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000048" group-title="Play-x UHD",Play-X Советская эстрада HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4b575e9ee85f508317e506c06d8b6fbc/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="orel_i_reshka_UHD" group-title="Play-x UHD",Play-X Орёл и Решка UHD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f1184ba7dc60dd460f303f6ce6761c23/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Netflix_4K" group-title="Play-x UHD",Clarity4K Netflix
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/259dd3cc20154b0844a826fb6efd9b79/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000017" group-title="Play-x UHD",Play-X Пограничный HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e5d31bbbc3fd101fca7c857c02a1a8b3/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="movie_90s_4k" group-title="Play-x UHD",Clarity4k КиноФраншизы
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/bbf8b3be649266371291d787b8acc71a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="nachse_kino_4k" group-title="Play-x UHD",Clarity4K Наше кино
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/af5603dbdd8e0cfe2df1fcef8f6b496b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="skazki_sssr_1" group-title="Play-x UHD",Clarity4K Ретро-Сказка 1
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9edf320d96db544df57678a1defc40eb/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="skazki_sssr_2" group-title="Play-x UHD",Clarity4K Ретро-Сказка 2
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0fc14f34dbd62b1aeab32cfcd4c4ecbd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="comedy_ssr_2_4k" group-title="Play-x UHD",Clarity4K Комедия СССР 2
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/a379a64a8bd1a2b6dc8282004d04572b/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="GalaxyFilms_4K" group-title="Play-x UHD",Clarity4K Galaxy Films
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f5706658d1049d48655768deb58d3514/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="candid_fashion_4k" group-title="Play-x UHD",Clarity4K Мода ХХХ
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/e443c55b4325dc4d7496603af1c347c9/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="fantastic" group-title="Play-x UHD",Clarity4K Фантастика
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/659c6e8d11873dbc6794b5f37e18be44/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="UrbanBlack_4k" group-title="Play-x UHD",Clarity4K UrbanBlack
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/46bd8a2be01281bbbd1cb412ae6fa166/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="combat_4k" group-title="Play-x UHD",Clarity4k Боевик
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/825516cad1133ab4c559564c55b23172/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000044" group-title="Play-x UHD",Play-X Золотые зарубежные хиты HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/04b6218e7ba004209dcaed6cf488bd5f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="NBO_series_4k" group-title="Play-x UHD",Clarity4K HBO series
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/941a9bb701110da2dd117c48756a038f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="triller_4k" group-title="Play-x UHD",Clarity4K Триллер
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/440d49a5c4f4cd779f610077cf0124c6/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="relax_fireplace_4k" group-title="Play-x UHD",Clarity4K Города
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/c996b409c1bb5ac415524a9edc72ee57/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="stories_in_time_4k" group-title="Play-x UHD",Clarity4K Ужасы (VHS)
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/5fc29deb8842a476a2d3284b60982fc1/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000043" group-title="Play-x UHD",Play-X Хиты 80-х HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f3c2265ec9f4461ecc06dde9e6436451/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="uzasy_vhs_siries4k" group-title="Play-x UHD",Clarity4K Ужасы VHS (siries)
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6758d8c15b2656cbe24de87824822796/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000045" group-title="Play-x UHD",Play-X Русские хиты HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f9f587dcfd45fab9a4f04183166854bd/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="made_in_the_USSR_4K" group-title="Play-x UHD",Clarity4K КиноСССР
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1bcd5025337d2b69b1d26cd9f2ee390f/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="000016" group-title="Play-x UHD",Play-X Женский Стендап HD
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/054cb08ba55a5a5f8885578644125c18/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="fantastika_2" group-title="Play-x UHD",Clarity4K Фантастика (siries)
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/6ffa0721b090aa3f5efaf737f37584aa/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="comedy_vhs" group-title="Play-x UHD",Clarity4K Комедия (VHS)
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/0ac3a709b789328e128bc78fef8b8698/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="kinosharm_4K" group-title="Play-x UHD",Clarity4K Киношарм
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/f8005baee26036f80405ceee9b282ed7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="angel_xxx_4K" group-title="Для взрослых 18+",Clarity4K Angel XXX
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/ab9139027fc1239db8b1fbdbfe0c863e/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="RemasterWave_4k" group-title="Play-x UHD",Clarity4K Remaster Wave
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d6de7d04d593b55f57cacdd739aefe28/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Francemusic_4k" group-title="Play-x UHD",Clarity4K Eurovision
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/9536673ac1eba9d004b3a1b092e6a7da/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="russian_music_4k" group-title="Play-x UHD",Clarity4K Russian music
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1acc88df527fed46b9032379785e219a/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="BluesString_4K" group-title="Play-x UHD",Clarity4K BluesString
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/86c328cc61759fdaaa799290c27e3322/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="music_1_4K" group-title="Play-x UHD",Clarity4K World Music
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/632f1fe200b50e9ac867ce7487d04af0/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="heavy_metal_4k" group-title="Play-x UHD",Clarity4K Heavy metal
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/296c98a7dcb9742ec108f423eaa43a48/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="x00006" group-title="Play-x UHD",Play-X Erotic XXX
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/bc31a7ea70807e4b1067ecf369612e31/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cosmosmir_4k" group-title="Play-x UHD",Clarity4K Космос
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/989678cf1f5710bc4b25b84423254175/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="music_ukraine" group-title="Play-x UHD",Clarity4K Ukrainian music
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/d23b919a7bfa4f0588e8915a1bb5890c/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="AutoMaster_4k" group-title="Play-x UHD",Clarity4K Avto Blog
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/48c2a001a0e01ec796d036394861cc26/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="Vselenaya_4k" group-title="Play-x UHD",Clarity4k Вселенная
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/eb80a9004fac34e0af68351b585b0760/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="x00001" group-title="Play-x UHD",Play-X Spy XXX
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/4e7e201004ca5dff9e53f1cc736fcc80/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="ufo_4k" group-title="Play-x UHD",Clarity4k UFO
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/1fd1592f1c2c919355a8cf0f6b807cd7/index.m3u8?v=4dc34b698c81753c9ba8f17c
+#EXTINF:-1 tvg-id="cosmosmir_4k2" group-title="Play-x UHD",Clarity4K Космомир 2
+http://45.151.137.119:2095/subscriber/3293.b333e7baeff955b9964a51c77d918efe074f935f131026b229b4e49726076212/ch/42afd78c02d9a0a9abae7fc5098d8f43/index.m3u8?v=4dc34b698c81753c9ba8f17c
